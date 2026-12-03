@@ -1,6 +1,6 @@
 cask "growthrouter" do
-  version "1.2.0"
-  sha256 "da5744bf1c32047c287d473a1fc2d0032aa9edf6059ed2c347ad975e9204578e"
+  version "1.2.1"
+  sha256 "f22845575439807f056a0ec25fea4cb7c0a5251ed5de86d30e1d750dd0733763"
 
   url "https://pub-75e5162275714e4a88377fa407da3bc9.r2.dev/mac/GrowthRouter-#{version}.dmg",
       verified: "pub-75e5162275714e4a88377fa407da3bc9.r2.dev/mac/"
