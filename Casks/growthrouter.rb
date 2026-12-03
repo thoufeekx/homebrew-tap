@@ -1,9 +1,8 @@
 cask "growthrouter" do
-  version "1.3.1"
-  sha256 "9ef38df5f8efd0e53f46c204eda08746d845403024866733e0ac1b9c3f6ec062"
+  version "1.3.2"
+  sha256 "9e7208b04cbc1bd44964c6ada36e07406eaf07e466572d92ffd11d840868e377"
 
-  url "https://pub-75e5162275714e4a88377fa407da3bc9.r2.dev/mac/GrowthRouter-#{version}.dmg",
-      verified: "pub-75e5162275714e4a88377fa407da3bc9.r2.dev/mac/"
+  url "https://pub-75e5162275714e4a88377fa407da3bc9.r2.dev/mac/GrowthRouter-#{version}.dmg"
   name "GrowthRouter"
   desc "Posts the replies you approve from your own browser"
   homepage "https://growthrouter.dev/"
@@ -15,7 +14,7 @@ cask "growthrouter" do
     end
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "GrowthRouter.app"
 
