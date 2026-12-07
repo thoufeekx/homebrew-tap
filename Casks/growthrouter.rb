@@ -1,8 +1,8 @@
 cask "growthrouter" do
-  version "1.3.20"
-  sha256 "8196c08e06602a33b25fb9c4c414b32589aa63644d55fbf95be687dcbf5bf0a6"
+  version "1.3.21"
+  sha256 "e1e5258af476171fe4e02746917e5bccacdb8a5077bdc9734b847a762f9323b7"
 
-  url "https://pub-75e5162275714e4a88377fa407da3bc9.r2.dev/mac/GrowthRouter-#{version}.dmg"
+  url "https://growthrouter.dev/download/mac/GrowthRouter-#{version}.dmg"
   name "GrowthRouter"
   desc "Posts the replies you approve from your own browser"
   homepage "https://growthrouter.dev/"
